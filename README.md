@@ -1,5 +1,7 @@
 # FastAPI + Celery Worker + Beat + Flower + PostgreSQL + Redis (Railway Starter)
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/fastapi-celery-worker-beat-flower-postgr?referralCode=2psx_t)
+
 Production-ready **6-service Python backend starter** designed for one-click deployment on [Railway](https://railway.com) with zero required configuration inputs.
 
 ## Architecture (Single Repo, 4 Runtime Modes + 2 Managed Datastores)
